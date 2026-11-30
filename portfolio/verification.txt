@@ -1,0 +1,23 @@
+$ python portfolio/ticket_kpis.py
+{
+  "as_of": "2026-11-01",
+  "city": [
+    [
+      "North",
+      1,
+      1
+    ],
+    [
+      "South",
+      1,
+      0
+    ]
+  ],
+  "district": [
+    [
+      "North",
+      1,
+      1
+    ]
+  ]
+}
