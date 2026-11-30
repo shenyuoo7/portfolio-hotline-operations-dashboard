@@ -3253,35 +3253,35 @@
   resolved "https://registry.yarnpkg.com/@oxfmt/binding-win32-x64-msvc/-/binding-win32-x64-msvc-0.79.0.tgz#29e27bd191567a0b0f890f460d1f5c91b20fe0e8"
   integrity sha512-JLaeaQ+4LkQiVXY06JIV1dBFEDJzssvDieK/3Poi6CsY+c4UxghZVrrsfcKGJ5R/0F2Sw3C5Lf5Hu0sM5qJfPw==
 
-"@oxlint-tsgolint/darwin-arm64@7.0.2007":
-  version "7.0.2007"
-  resolved "https://registry.yarnpkg.com/@oxlint-tsgolint/darwin-arm64/-/darwin-arm64-7.0.2007.tgz#77c1646ec8e52fc8e53d7fedfdb327848585c20f"
-  integrity sha512-bjNxPFyu1wNK74epHzXrtVLrj7oEuB8jQvJZDSia2d5EZ/0YgnyhI37E9U530IUZlNCqlTWjko1iT3CKAYF9+A==
+"@oxlint-tsgolint/darwin-arm64@7.0.2008":
+  version "7.0.2008"
+  resolved "https://registry.yarnpkg.com/@oxlint-tsgolint/darwin-arm64/-/darwin-arm64-7.0.2008.tgz#46f7a87bbb9aee9332f8b5beb59b67d04b63d7ff"
+  integrity sha512-RXcQ439KXqspwHtw39825cyFmvrkOa1AA2CnqFNNG0pVJB0FdhpfQZsDLjRc/3Mt/uEG0MWOG50Hl09J2Ra9UA==
 
-"@oxlint-tsgolint/darwin-x64@7.0.2007":
-  version "7.0.2007"
-  resolved "https://registry.yarnpkg.com/@oxlint-tsgolint/darwin-x64/-/darwin-x64-7.0.2007.tgz#f2761406f1a11200542ca89d21c8f7616855e357"
-  integrity sha512-dCd7mzk2FeTaU46LLeXy5mQyEFICaPqlew/LpehNzEuL86D0jTYlwZHbibRqdRrvkSNgq1szz/7014FIHgyV1g==
+"@oxlint-tsgolint/darwin-x64@7.0.2008":
+  version "7.0.2008"
+  resolved "https://registry.yarnpkg.com/@oxlint-tsgolint/darwin-x64/-/darwin-x64-7.0.2008.tgz#603c288d008536d2f0dfb6bd30eadc0b2c7b688e"
+  integrity sha512-4FpkHVDF1I4W0Owgsff8rDdf/XVcI9aoqflqyh3JiMCg7zCzWNkB0hfKMNjMDYDAeK/k1CNawAb7Y7mYGr/Xhg==
 
-"@oxlint-tsgolint/linux-arm64@7.0.2007":
-  version "7.0.2007"
-  resolved "https://registry.yarnpkg.com/@oxlint-tsgolint/linux-arm64/-/linux-arm64-7.0.2007.tgz#5599878af2398919440c1cb8148ed136934bf1f2"
-  integrity sha512-qb0XUQXuTmQ8H++zsx/tQitG0/fU3BE16KGp1qXExeDgRzEc7WIlCuN1i+rmA40lty9gQs+x3a73BFODVhTZqA==
+"@oxlint-tsgolint/linux-arm64@7.0.2008":
+  version "7.0.2008"
+  resolved "https://registry.yarnpkg.com/@oxlint-tsgolint/linux-arm64/-/linux-arm64-7.0.2008.tgz#06fc057df649412d3af690af6383b75b13bec943"
+  integrity sha512-CmheyZowc+sbXlZ2ksFrbqR6Mnu+HHheZZKTP3FpDBe64eCp6DzSrjcR2VHRj6mC2UKF1ZO0J8Z1e9Bgji4kKw==
 
-"@oxlint-tsgolint/linux-x64@7.0.2007":
-  version "7.0.2007"
-  resolved "https://registry.yarnpkg.com/@oxlint-tsgolint/linux-x64/-/linux-x64-7.0.2007.tgz#67e6b52cf75e6eee82d5c5602ecb451c1b84865b"
-  integrity sha512-75vx0067HSgxq/HEZzlHwqhcujn3bshg43fVLTx604jZdZZMQfPVCcxTh2RTEShP7ACT1PRty6vboZlWh5RtEA==
+"@oxlint-tsgolint/linux-x64@7.0.2008":
+  version "7.0.2008"
+  resolved "https://registry.yarnpkg.com/@oxlint-tsgolint/linux-x64/-/linux-x64-7.0.2008.tgz#f14b96a948fc6defea84b3899584b4fe8028a0bb"
+  integrity sha512-7by4bup5rF9q7i19G6zPDXgywBi3tFB6jGzefoc/BfleNS0Q/eleYpD2SDLmsXzN2hFpDrfAskx7H0WnUtKbtQ==
 
-"@oxlint-tsgolint/win32-arm64@7.0.2007":
-  version "7.0.2007"
-  resolved "https://registry.yarnpkg.com/@oxlint-tsgolint/win32-arm64/-/win32-arm64-7.0.2007.tgz#9687f467ecaeb88d0bef281edba1c81f2f1e2dc1"
-  integrity sha512-6zl7I+BvScfOPtnPtSEP5JA+z8NkDPGd47YnQChL5lLF/Dzs7Rasr1G+q0zGlQcP8OEgW43hW4QlUTXxPfD13Q==
+"@oxlint-tsgolint/win32-arm64@7.0.2008":
+  version "7.0.2008"
+  resolved "https://registry.yarnpkg.com/@oxlint-tsgolint/win32-arm64/-/win32-arm64-7.0.2008.tgz#665ce23b98a094b4c73834b9d2cc8ae90b74a7c4"
+  integrity sha512-u12UqT/xG64vXclqfe3/7I4j2mWSMZmXsMRBxbgmGfHaEfZUEzxl1QCNyx3TDM5OfsWWKH4dAHJtDRxTAiYA7A==
 
-"@oxlint-tsgolint/win32-x64@7.0.2007":
-  version "7.0.2007"
-  resolved "https://registry.yarnpkg.com/@oxlint-tsgolint/win32-x64/-/win32-x64-7.0.2007.tgz#6acf9021edde4d45196497a9771933f527063612"
-  integrity sha512-VptFHYhBm0SIWCUkx89hmTrKVOQsDg0iB1YE3EBlvRRtCHGUd3pU1kMxPBg1wOd83ZMmIn7zB6maBROtpmrP5g==
+"@oxlint-tsgolint/win32-x64@7.0.2008":
+  version "7.0.2008"
+  resolved "https://registry.yarnpkg.com/@oxlint-tsgolint/win32-x64/-/win32-x64-7.0.2008.tgz#c8d1161211f947435783d2b8933e3186025fbd2c"
+  integrity sha512-Vjev4Ns8rdGa4Tb85ZsBkei0reLa77j3FNJsCKPo2gi5oTPK5O2eN42sim2ewoorgx7JQ3+49YuUKa1d6UKHPw==
 
 "@oxlint/binding-android-arm-eabi@1.94.0":
   version "1.94.0"
@@ -11653,17 +11653,17 @@ oxfmt@^0.79.0:
     "@oxfmt/binding-win32-ia32-msvc" "0.79.0"
     "@oxfmt/binding-win32-x64-msvc" "0.79.0"
 
-oxlint-tsgolint@^7.0.2007:
-  version "7.0.2007"
-  resolved "https://registry.yarnpkg.com/oxlint-tsgolint/-/oxlint-tsgolint-7.0.2007.tgz#8032cfa3f081da2a787cc5c2791eee40bea51c7f"
-  integrity sha512-i8X2qf6VVqFzoNVP34joMKuZpO6T2uXMOgKJaSPFc6p+E3FTnbIGPRbI8K4ZApmtDTMu2CIeGfpzeK1zzGwfnA==
+oxlint-tsgolint@^7.0.2008:
+  version "7.0.2008"
+  resolved "https://registry.yarnpkg.com/oxlint-tsgolint/-/oxlint-tsgolint-7.0.2008.tgz#db092816034ade7a36b7e44394a4cf454bb96c3c"
+  integrity sha512-QuRK+gdriCwpOs+1PGq6/aImEEEK+EClNptdVtI0y4bDOhJ0uH/v3noz+yPKe+DYOTdkej75/5f3ouOGP5EGrQ==
   optionalDependencies:
-    "@oxlint-tsgolint/darwin-arm64" "7.0.2007"
-    "@oxlint-tsgolint/darwin-x64" "7.0.2007"
-    "@oxlint-tsgolint/linux-arm64" "7.0.2007"
-    "@oxlint-tsgolint/linux-x64" "7.0.2007"
-    "@oxlint-tsgolint/win32-arm64" "7.0.2007"
-    "@oxlint-tsgolint/win32-x64" "7.0.2007"
+    "@oxlint-tsgolint/darwin-arm64" "7.0.2008"
+    "@oxlint-tsgolint/darwin-x64" "7.0.2008"
+    "@oxlint-tsgolint/linux-arm64" "7.0.2008"
+    "@oxlint-tsgolint/linux-x64" "7.0.2008"
+    "@oxlint-tsgolint/win32-arm64" "7.0.2008"
+    "@oxlint-tsgolint/win32-x64" "7.0.2008"
 
 oxlint@^1.93.0:
   version "1.94.0"
