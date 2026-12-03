@@ -16,8 +16,4 @@ python portfolio/ticket_kpis.py
 
 - [查看核心源码 · ticket_kpis.py](portfolio/ticket_kpis.py)
 - [Apache Superset 业务实现](superset/charts/api.py)
-- [接口、输入格式与示例](portfolio/README.md)
-
-## 开源组件与许可
-
-Apache Superset 提供数据分析与可视化。 [Apache Superset 固定版本](https://github.com/apache/superset/tree/54a350cf6aa08a2a6d277151184c34d9d7f14e38) · [构建文档](README.upstream.md) · [许可说明](LICENSE.txt) · [NOTICE](NOTICE)
+- [接口、输入格式与示例](portfolio/README.md) · [Apache Superset 工程文档](README.upstream.md)
