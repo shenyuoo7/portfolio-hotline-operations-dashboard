@@ -224,7 +224,7 @@ fastmcp = [
     "joserfc>=1.8.0",
     # Security: CVE-2026-53537, CVE-2026-53538, CVE-2026-53539, CVE-2026-53540
     # - python-multipart (pulled in transitively via fastmcp-slim and mcp).
-    "python-multipart>=0.0.33",
+    "python-multipart>=0.0.34",
 ]
 # sqlalchemy-firebird >=2.0.0 unconditionally requires SQLAlchemy 2.0 on
 # Python >=3.8 (which covers Superset's >=3.11 floor), with no dual-compat
